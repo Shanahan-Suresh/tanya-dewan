@@ -18,8 +18,7 @@ The "Known gaps" notes below are limits on record, not planned work.
   Acts, in one release.
 - Enrichments: question-answer pairs, topic and entity tags, summaries in English and Malay,
   commitments tracker.
-- No scores on MPs, two-language summaries, attendance later. Review page:
-  https://claude.ai/artifact/Y7eboyDpffNvuniLQNU8gh (its source stays local and git-ignored).
+- No scores on MPs, two-language summaries, attendance later. Its source stays local and git-ignored.
 - Act texts come from the Laws of Malaysia portal through the installed Chrome, as a visitor gets
   them. No decryption code of our own.
 - The site is Tanya Dewan with the L4 logo; the Python package and the local folder keep
@@ -135,7 +134,7 @@ records `data/enrich/pilot.jsonl`; full records `data/enriched.jsonl`. Tests:
 - Prompt 2 pilot (measured 2026-10-22): 212 records, 0 failures, 192 question-answer pairs, 93
   commitments kept and 1 dropped, 5 figures and 12 entities dropped. Blind audit, 40 records, seed 2 (`data/enrich/audits/prompt2/`): 33 publishable, 8
   major defects (5 unsupported_or_wrong, 1 missed_item, 1 false_commitment, 1 malay_quality).
-- Owner review page: https://claude.ai/artifact/YVjbeGgS1Bu28rAtFS9hHc (source
+- Owner review page (source
   `docs/enrich-pilot-review.html`, built by `python tools/pilot_review.py` from
   `tools/pilot_review_template.html`; capabilities `{db: {}}`). 20 prompt-2 records; each
   starts "Right"; db collection `verdicts` (`verdicts/<unit id>` with verdict and note,
@@ -329,11 +328,10 @@ push. `gh api repos/Shanahan-Suresh/tanya-dewan/pages/builds/latest` shows when 
   filters and paging; the answer streamed by `POST /api/ask/stream` (stage, passages, text, done,
   error events). It grew from the Civic direction (`docs/design/civic/`) with three Console
   features (citation hover lights its source, the MP month-by-year grid, the debate speaker map
-  with J and K); showcase of those directions: https://claude.ai/artifact/KWLv7EmBCyYXLt1XbJK4d8,
+  with J and K); showcase of those directions: its page,
   generators `docs/design/gazette/gen.py` and `docs/design/civic/build.py`.
-- Name and logo: Tanya Dewan (`config.SITE_NAME`; shortlist page
-  https://claude.ai/artifact/Pv5MVDAfWr2bwy8g1qK7YE) and the L4 diamond speech bubble (concepts
-  on https://claude.ai/artifact/Ub2MRtJRcswidYHisSDPi5, source `docs/design/logo/`), in the
+- Name and logo: Tanya Dewan (`config.SITE_NAME`) and the L4 diamond speech bubble (concepts
+  on its page, source `docs/design/logo/`), in the
   header, the icons (`tools/make_icons.py`) and the share image (`tools/make_og.py`).
 - Copy: one voice in English and Malay (voice guide in `data/copy-pass.md`). Presentation filters
   in `parlimen/web/present.py` (title case, readable dates). The Malay About page carries
@@ -419,8 +417,7 @@ the static demo, in English and Malay, light and dark, at desktop and 390 px.
 
 Four looks were built as working prototypes of the Ask, MP and debate pages in
 `docs/design/restyle/`: Sharpened, Bento, Stage and Poster, from the brief `BRIEF.md` there.
-Their screenshots stay out of git; `shoot.py` there remakes them. Review page:
-https://claude.ai/artifact/XEwd2Di5Px7yPjS6NA2A16. The owner picked Stage, with Sharpened's
+Their screenshots stay out of git; `shoot.py` there remakes them. The owner picked Stage, with Sharpened's
 polish on the record pages (2026-11-27); the build plan is `docs/design/restyle/PLAN.md`.
 
 - [x] Built: Bricolage fonts with `OFL-Bricolage.txt`, stage and paper tokens, shell, home,
